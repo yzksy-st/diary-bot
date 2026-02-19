@@ -101,7 +101,14 @@ pm2 startup
 pm2 save
 ```
 
+## Obsidian Vaultの準備
+
+日記の保存先として、Obsidian Vault用のプライベートリポジトリを別途作成してください。
+
+1. GitHubで新しい**プライベートリポジトリ**を作成（例: `obsidian-vault`）
+2. ローカルにクローンし、`.env`の`OBSIDIAN_VAULT_PATH`にそのパスを設定
+3. [Obsidian Git](https://github.com/denolehov/obsidian-git)プラグインを使えば、複数デバイス間で自動同期が可能
+
 ## 関連リポジトリ
 
 - [sinchoku-manager](https://github.com/yzksy-st/sinchoku-manager) - 定期リマインダーBot
-- [obsidian-valut](https://github.com/yzksy-st/obsidian-valut) - Obsidian Vault
